@@ -2,7 +2,7 @@
 
 ## Install
 ```bash
-git clone https://github.com/YOUR_USERNAME/python2-aarch64.git
+git clone https://github.com/San4255/python2-aarch64.git
 cd python2-aarch64
 ./install.sh
 
